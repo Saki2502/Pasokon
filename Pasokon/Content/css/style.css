@@ -1,0 +1,29 @@
+﻿.card-product-grid:hover {    
+    border-radius: 5px!important;
+}
+
+.container .pagination .page-item li {
+    padding-right: 5px !important;
+}
+
+.icon-area {
+    position: relative; /* Bắt buộc để căn thẻ notify theo icon */
+    display: inline-block;
+}
+
+.notify {
+    position: absolute;
+    top: -5px;
+    right: -10px;
+    display: inline-block;
+    padding: 0.25em 0.6em;
+    font-size: 75%;
+    font-weight: 700;
+    line-height: 1;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: baseline;
+    border-radius: 50%;
+    color: #fff;
+    background-color: #fa3434; /* Màu đỏ nổi bật */
+}

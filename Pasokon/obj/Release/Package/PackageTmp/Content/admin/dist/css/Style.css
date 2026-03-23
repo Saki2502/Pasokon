@@ -1,0 +1,11 @@
+﻿.content .pagination {
+    justify-content: center;
+}
+
+.content .pagination li {
+    padding-right: 10px;
+}
+
+body.sidebar-mini.layout-fixed.sidebar-collapse {
+    width: auto;
+}

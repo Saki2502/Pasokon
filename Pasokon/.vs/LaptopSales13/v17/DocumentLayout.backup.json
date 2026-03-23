@@ -1,0 +1,266 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|c:\\users\\admin\\desktop\\btl-ltcsdl\\laptopsales\\laptopsales13\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\views\\layout\\_index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:views\\layout\\_index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\content\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:content\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\content\\admin\\dist\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{DF44E5EA-7391-40AE-AA53-B64F924DA393}|LaptopSales13.csproj|solutionrelative:content\\admin\\dist\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Web.config",
+              "RelativeDocumentMoniker": "Web.config",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Web.config",
+              "RelativeToolTip": "Web.config",
+              "ViewState": "AgIAAMYAAAAAAAAAAAASwNgAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-23T04:28:17.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T04:26:49.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LogIn.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Account\\LogIn.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\LogIn.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Account\\LogIn.cshtml",
+              "RelativeToolTip": "Views\\Account\\LogIn.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAuwCsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T07:11:44.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\CartController.cs",
+              "RelativeToolTip": "Controllers\\CartController.cs",
+              "ViewState": "AgIAAJcAAAAAAAAAAAAqwKAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T05:21:34.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T07:07:30.043Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAqwKMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-20T06:41:55.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAEQBAAAAAAAAAAAAAKwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T04:41:52.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACYAAABrAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-04-23T14:15:08.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAADQAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T14:15:08.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Layout\\_Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Layout\\_Index.cshtml",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Views\\Layout\\_Index.cshtml",
+              "RelativeToolTip": "Views\\Layout\\_Index.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAC0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-20T02:21:36.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T14:15:08.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAqwCQAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T14:15:08.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Content\\css\\style.css",
+              "RelativeDocumentMoniker": "Content\\css\\style.css",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Content\\css\\style.css",
+              "RelativeToolTip": "Content\\css\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-04-23T14:15:08.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Style.css",
+              "DocumentMoniker": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Content\\admin\\dist\\css\\Style.css",
+              "RelativeDocumentMoniker": "Content\\admin\\dist\\css\\Style.css",
+              "ToolTip": "C:\\Users\\ADMIN\\Desktop\\BTL-LTCSDL\\LaptopSales\\LaptopSales13\\Content\\admin\\dist\\css\\Style.css",
+              "RelativeToolTip": "Content\\admin\\dist\\css\\Style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2024-04-23T14:15:08.333Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

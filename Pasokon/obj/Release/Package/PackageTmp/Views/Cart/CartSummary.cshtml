@@ -1,0 +1,10 @@
+﻿<a href="@Url.Action("Index", "Cart")" class="widget-view">
+    <div class="icon-area">
+        <i class="fa fa-shopping-cart"></i>
+        @if (ViewBag.CartCount > 0)
+        {
+            <span class="notify">@ViewBag.CartCount</span>
+        }
+    </div>
+    <small class="text"> Giỏ hàng </small>
+</a>

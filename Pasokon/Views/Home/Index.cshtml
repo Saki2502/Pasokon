@@ -1,0 +1,410 @@
+﻿﻿@model LaptopSales13.Models.HomeModels
+
+@{
+    ViewBag.Title = "Home Page";
+    Layout = "~/Views/Layout/_Index.cshtml";
+}
+
+
+<!-- ========================= SECTION MAIN  ========================= -->
+<section class="section-main padding-y">
+    <main class="card">
+        <div class="card-body">
+
+            <div class="row">
+                @*<aside class="col-lg col-md-3 flex-lg-grow-0">
+                    <h6>DANH MỤC</h6>
+                    <nav class="nav-home-aside">
+                        <ul class="menu-category">
+                            @foreach (var item in Model.ListCategory)
+                            {
+                                <li>@Html.ActionLink(@item.CategoryName, "Index", "Product", new { page = 1, category = @item.CategoryID }, null)</li>
+                            }
+
+                        </ul>
+                    </nav>
+                </aside>*@ <!-- col.// -->
+                <div class="container-fluid p-0">
+                    <div id="carousel1_indicator" class="slider-home-banner carousel slide" data-ride="carousel">
+                        <ol class="carousel-indicators">
+                            <li data-target="#carousel1_indicator" data-slide-to="0" class="active"></li>
+                            <li data-target="#carousel1_indicator" data-slide-to="1"></li>
+                            <li data-target="#carousel1_indicator" data-slide-to="2"></li>
+                        </ol>
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="~/Content/images/banners/slide1.png" class="d-block w-100" alt="First slide">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="~/Content/images/banners/slide2.png" class="d-block w-100" alt="Second slide">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="~/Content/images/banners/slide3.png" class="d-block w-100" alt="Third slide">
+                            </div>
+                        </div>
+                        <a class="carousel-control-prev" href="#carousel1_indicator" role="button" data-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Previous</span>
+                        </a>
+                        <a class="carousel-control-next" href="#carousel1_indicator" role="button" data-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="sr-only">Next</span>
+                        </a>
+                    </div>
+                </div>
+                <!--<div class="col-md-9 col-xl-7 col-lg-7">-->
+
+                    <!-- ================== COMPONENT SLIDER  BOOTSTRAP  ==================  -->
+                    <!--<div id="carousel1_indicator" class="slider-home-banner carousel slide" data-ride="carousel">
+                <ol class="carousel-indicators">
+                    <li data-target="#carousel1_indicator" data-slide-to="0" class="active"></li>
+                    <li data-target="#carousel1_indicator" data-slide-to="1"></li>
+                    <li data-target="#carousel1_indicator" data-slide-to="2"></li>
+                </ol>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <img src="~/Content/images/banners/slide1.png" alt="First slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/Content/images/banners/slide2.png" alt="Second slide">
+                    </div>
+                    <div class="carousel-item">
+                        <img src="~/Content/images/banners/slide3.png" alt="Third slide">
+                    </div>
+                </div>
+                <a class="carousel-control-prev" href="#carousel1_indicator" role="button" data-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Previous</span>
+                </a>
+                <a class="carousel-control-next" href="#carousel1_indicator" role="button" data-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="sr-only">Next</span>
+                </a>
+            </div>-->
+                    <!-- ==================  COMPONENT SLIDER BOOTSTRAP end.// ==================  .// -->
+
+                <!--</div>--> <!-- col.// -->
+                @*<div class="col-md d-none d-lg-block flex-grow-1">
+            <aside class="special-home-right">
+                <h6 class="bg-blue text-center text-white mb-0 p-2">Danh mục nổi bật</h6>
+                @foreach (var item in Model.ListCategory.Take(3))
+                {
+                    <div class="card-banner border-bottom">
+                        <div class="py-3" style="width:80%">
+                            <h6 class="card-title">@item.CategoryName</h6>
+                            <a href="#" class="btn btn-secondary btn-sm"> Mua Ngay </a>
+                        </div>
+                        <img src="https://logodix.com/logo/1280688.png" height="80" class="img-bg">
+                    </div>
+                }
+
+            </aside>
+        </div>*@ <!-- col.// -->
+            </div> <!-- row.// -->
+
+        </div> <!-- card-body.// -->
+    </main> <!-- card.// -->
+
+</section>
+<!-- ========================= SECTION MAIN END// ========================= -->
+<!-- =============== SECTION DEAL =============== -->
+<section class="padding-bottom">
+    <div class="card card-deal">
+        <div class="col-heading content-body">
+            <header class="section-heading">
+                <h3 class="section-title">GIẢM GIÁ SỐC</h3>
+                <p>Thời gian có hạn</p>
+            </header><!-- sect-heading -->
+            <div class="timer">
+                <div> <span class="num">04</span> <small>Ngày</small></div>
+                <div> <span class="num">12</span> <small>Giờ</small></div>
+                <div> <span class="num">58</span> <small>Phút</small></div>
+                <div> <span class="num">02</span> <small>Giây</small></div>
+            </div>
+            <script>
+                // Đặt thời gian mà bạn muốn đếm ngược tới
+                var countDownDate = new Date("Jun 15, 2026 23:59:59").getTime();
+                // Cập nhật đồng hồ đếm ngược sau mỗi 1 giây
+                var countdownfunction = setInterval(function () {
+                    // Lấy thời gian hiện tại
+                    var now = new Date().getTime();
+                    // Tìm ra khoảng cách giữa bây giờ và thời gian đếm ngược
+                    var distance = countDownDate - now;
+                    // Tính toán số ngày, giờ, phút và giây còn lại
+                    var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+                    var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                    var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+                    var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+                    // Hiển thị kết quả trong các phần tử HTML với class="num"
+                    document.querySelectorAll('.timer .num')[0].innerText = days;
+                    document.querySelectorAll('.timer .num')[1].innerText = hours;
+                    document.querySelectorAll('.timer .num')[2].innerText = minutes;
+                    document.querySelectorAll('.timer .num')[3].innerText = seconds;
+                    // Nếu đồng hồ đếm ngược kết thúc, hiển thị một thông báo
+                    if (distance < 0) {
+                        clearInterval(countdownfunction);
+                        document.querySelector(".timer").innerHTML = "Đã hết giờ!";
+                    }
+                }, 1000);
+            </script>
+        </div> <!-- col.// -->
+        <div class="row no-gutters items-wrap">
+            @foreach (var item in Model.ListProduct.Take(5))
+            {
+                <div class="col-md col-6">
+                    <figure class="card-product-grid card-sm">
+                        <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="img-wrap">
+                            <img src="@item.ImageURL">
+                        </a>
+                        <div class="text-wrap p-3">
+                            <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="title">@item.ProductName</a>
+                            <span class="badge badge-danger"> -20% </span>
+                        </div>
+                    </figure>
+                </div> <!-- col.// -->
+            }
+
+        </div>
+    </div>
+
+</section>
+<!-- =============== SECTION DEAL // END =============== -->
+<!-- =============== SECTION 1 =============== -->
+<section class="padding-bottom">
+    <header class="section-heading heading-line">
+        <h4 class="title-section text-uppercase">ĐẾN TỪ NHÀ PHÂN PHỐI XGEAR</h4>
+    </header>
+
+    <div class="card card-home-category">
+        <div class="row no-gutters">
+            <div class="col-md-3">
+
+                <div class="home-category-banner bg-light-orange">
+                    <h5 class="title">XGear</h5>
+                    <p>Xgear là một thương hiệu hàng đầu trong lĩnh vực bán Laptop Gaming và các thiết bị công nghệ liên quan đến máy tính. Với tầm nhìn của mình, Xgear tập trung vào việc cung cấp cho khách hàng những sản phẩm chất lượng cao, hiệu suất mạnh mẽ và trải nghiệm đỉnh cao trong lĩnh vực này. </p>
+                    @*<a href="#" class="btn btn-outline-primary rounded-pill">MUA NGAY</a>*@
+                    <img src="~/Content/images/xgear.png" class="img-bg">
+                </div>
+
+            </div> <!-- col.// -->
+            <div class="col-md-9">
+                <ul class="row no-gutters bordered-cols">
+                    @foreach (var item in Model.ListProduct.Where(n => n.SupplierID == 1).Take(8))
+                    {
+                        <li class="col-6 col-lg-3 col-md-4">
+                            <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="item">
+                                <div class="card-body">
+                                    <h6 class="title">@item.ProductName</h6>
+                                    <img class="img-sm float-right" src="@item.ImageURL">
+                                    <p class="text-muted">@string.Format("{0:#,##0}", item.Price)đ</p>
+                                </div>
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div> <!-- col.// -->
+        </div> <!-- row.// -->
+    </div> <!-- card.// -->
+</section>
+
+<section class="padding-bottom">
+    <header class="section-heading heading-line">
+        <h4 class="title-section text-uppercase">ĐẾN TỪ NHÀ PHÂN PHỐI FPTSHOP</h4>
+    </header>
+
+    <div class="card card-home-category">
+        <div class="row no-gutters">
+            <div class="col-md-3">
+
+                <div class="home-category-banner bg-light-orange">
+                    <h5 class="title">FPTSHOP</h5>
+                    <p>FPT Shop là chuỗi cửa hàng bán lẻ chuyên về các sản phẩm kỹ thuật số như Điện thoại di động, Máy tính bảng, Máy tính xách tayvà phụ kiện điện tử... FPT Shop là trung tâm bán lẻ đầu tiên của Việt Nam được cấp chứng chỉ ISO 9001: 2000 quản lý chất lượng theo tiêu chuẩn quốc tế.</p>
+                    @*<a href="#" class="btn btn-outline-primary rounded-pill">MUA NGAY</a>*@
+                    <img src="~/Content/images/fptshop.png" class="img-bg">
+                </div>
+
+            </div> <!-- col.// -->
+            <div class="col-md-9">
+                <ul class="row no-gutters bordered-cols">
+                    @foreach (var item in Model.ListProduct.Where(n => n.SupplierID == 2).Take(8))
+                    {
+                        <li class="col-6 col-lg-3 col-md-4">
+                            <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="item">
+                                <div class="card-body">
+                                    <h6 class="title">@item.ProductName</h6>
+                                    <img class="img-sm float-right" src="@item.ImageURL">
+                                    <p class="text-muted">@string.Format("{0:#,##0}", item.Price)đ</p>
+                                </div>
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div> <!-- col.// -->
+        </div> <!-- row.// -->
+    </div> <!-- card.// -->
+</section>
+
+<section class="padding-bottom">
+    <header class="section-heading heading-line">
+        <h4 class="title-section text-uppercase">ĐẾN TỪ NHÀ PHÂN PHỐI GEARVN</h4>
+    </header>
+
+    <div class="card card-home-category">
+        <div class="row no-gutters">
+            <div class="col-md-3">
+
+                <div class="home-category-banner bg-light-orange">
+                    <h5 class="title">GEARVN</h5>
+                    <p>GEARVN được thành lập vào 2015 với sứ mệnh cung cấp những dịch vụ và sản phẩm công nghệ hàng đầu tại Việt Nam. Với mục tiêu mang lại những trải nghiệm dịch vụ và sản phẩm khác biệt đến với khách hàng, GEARVN đã, đang và sẽ ngày ngày hoàn thiện hơn mỗi ngày.</p>
+                    @*<a href="#" class="btn btn-outline-primary rounded-pill">MUA NGAY</a>*@
+                    <img src="~/Content/images/gearvn.png" class="img-bg">
+                </div>
+
+            </div> <!-- col.// -->
+            <div class="col-md-9">
+                <ul class="row no-gutters bordered-cols">
+                    @foreach (var item in Model.ListProduct.Where(n => n.SupplierID == 3).Take(8))
+                    {
+                        <li class="col-6 col-lg-3 col-md-4">
+                            <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="item">
+                                <div class="card-body">
+                                    <h6 class="title">@item.ProductName</h6>
+                                    <img class="img-sm float-right" src="@item.ImageURL">
+                                    <p class="text-muted">@string.Format("{0:#,##0}", item.Price)đ</p>
+                                </div>
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div> <!-- col.// -->
+        </div> <!-- row.// -->
+    </div> <!-- card.// -->
+</section>
+
+<section class="padding-bottom">
+    <header class="section-heading heading-line">
+        <h4 class="title-section text-uppercase">ĐẾN TỪ NHÀ PHÂN PHỐI HACOM</h4>
+    </header>
+
+    <div class="card card-home-category">
+        <div class="row no-gutters">
+            <div class="col-md-3">
+
+                <div class="home-category-banner bg-light-orange">
+                    <h5 class="title">HACOM</h5>
+                    <p>Công ty Cổ phần Máy tính Hà Nội, tiền thân là Công ty TNHH máy tính Hà Nội được thành lập từ tháng 8/2001, là một trong những doanh nghiệp tiên phong kinh doanh bán lẻ ngành hàng IT và các sản phẩm công nghệ.</p>
+                    @*<a href="#" class="btn btn-outline-primary rounded-pill">MUA NGAY</a>*@
+                    <img src="~/Content/images/hacom.png" class="img-bg">
+                </div>
+
+            </div> <!-- col.// -->
+            <div class="col-md-9">
+                <ul class="row no-gutters bordered-cols">
+                    @foreach (var item in Model.ListProduct.Where(n => n.SupplierID == 4).Take(8))
+                    {
+                        <li class="col-6 col-lg-3 col-md-4">
+                            <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="item">
+                                <div class="card-body">
+                                    <h6 class="title">@item.ProductName</h6>
+                                    <img class="img-sm float-right" src="@item.ImageURL">
+                                    <p class="text-muted">@string.Format("{0:#,##0}", item.Price)đ</p>
+                                </div>
+                            </a>
+                        </li>
+                    }
+                </ul>
+            </div> <!-- col.// -->
+        </div> <!-- row.// -->
+    </div> <!-- card.// -->
+</section>
+
+
+<!-- =============== SECTION 1 END =============== -->
+<!-- =============== SECTION ITEMS =============== -->
+<section class="padding-bottom-sm">
+
+    <header class="section-heading heading-line">
+        <h4 class="title-section text-uppercase">SẢN PHẨM HOT</h4>
+    </header>
+
+    <div class="row row-sm">
+        @foreach (var item in Model.ListProduct.Take(18))
+        {
+            <div class="col-xl-2 col-lg-3 col-md-4 col-6">
+                <div href="#" class="card card-sm card-product-grid">
+                    <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="img-wrap"> <img src="@item.ImageURL"> </a>
+                    <figcaption class="info-wrap">
+                        <a href="@Url.Action("Details", "Product", new { id = item.ProductID})" class="title">@item.ProductName</a>
+                        <div class="price mt-1">@string.Format("{0:#,##0}", item.Price)đ</div> <!-- price-wrap.// -->
+                    </figcaption>
+                </div>
+            </div> <!-- col.// -->
+        }
+    </div> <!-- row.// -->
+</section>
+<!-- =============== SECTION ITEMS .//END =============== -->
+<!-- =============== SECTION SERVICES =============== -->
+<!--<section class="padding-bottom">
+
+    <header class="section-heading heading-line">
+        <h4 class="title-section text-uppercase">Trade services</h4>
+    </header>
+
+    <div class="row">
+        <div class="col-md-3 col-sm-6">
+            <article class="card card-post">
+                <img src="~/Content/images/posts/1.jpg" class="card-img-top">
+                <div class="card-body">
+                    <h6 class="title">Trade Assurance</h6>
+                    <p class="small text-uppercase text-muted">Order protection</p>
+                </div>
+            </article>-->
+<!-- card.// -->
+<!--</div>--> <!-- col.// -->
+<!--<div class="col-md-3 col-sm-6">
+    <article class="card card-post">
+        <img src="~/Content/images/posts/2.jpg" class="card-img-top">
+        <div class="card-body">
+            <h6 class="title">Pay anytime</h6>
+            <p class="small text-uppercase text-muted">Finance solution</p>
+        </div>
+    </article>-->
+<!-- card.// -->
+<!--</div>--> <!-- col.// -->
+<!--<div class="col-md-3 col-sm-6">
+    <article class="card card-post">
+        <img src="~/Content/images/posts/3.jpg" class="card-img-top">
+        <div class="card-body">
+            <h6 class="title">Inspection solution</h6>
+            <p class="small text-uppercase text-muted">Easy Inspection</p>
+        </div>
+    </article>-->
+<!-- card.// -->
+<!--</div>--> <!-- col.// -->
+<!--<div class="col-md-3 col-sm-6">
+    <article class="card card-post">
+        <img src="~/Content/images/posts/4.jpg" class="card-img-top">
+        <div class="card-body">
+            <h6 class="title">Ocean and Air Shipping</h6>
+            <p class="small text-uppercase text-muted">Logistic services</p>
+        </div>
+    </article>-->
+<!-- card.// -->
+<!--</div>--> <!-- col.// -->
+<!--</div>--> <!-- row.// -->
+<!--</section>-->
+<!-- =============== SECTION SERVICES .//END =============== -->
+<!-- =============== SECTION map =============== -->
+<section class="padding-bottom-sm">
+    <center>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2893.660979826166!2d106.68765417335557!3d10.77633365919884!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f3ae35e3725%3A0x20c5174a47f97be3!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBN4bufIFRQLkhDTSAtIEPGoSBz4bufIDE!5e1!3m2!1svi!2s!4v1773974855023!5m2!1svi!2s" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        @*<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.9306899560165!2d106.67599247601291!3d10.816616158449133!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x317528e195f816b7%3A0xfb5c0101490d8870!2zMzcxIE5ndXnhu4VuIEtp4buHbSwgUGjGsOG7nW5nIDMsIEfDsiBW4bqlcCwgVGjDoG5oIHBo4buRIEjhu5MgQ2jDrSBNaW5oIDcwMDAwLCBWaeG7h3QgTmFt!5e0!3m2!1svi!2s!4v1694606526181!5m2!1svi!2s" width="800" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>*@
+    </center>
+</section>
+
+
+<article class="my-4">
+    <img src="~/Content/images/banners/ad-sm.png" class="w-100">
+</article>
+
+<!-- container end.// -->

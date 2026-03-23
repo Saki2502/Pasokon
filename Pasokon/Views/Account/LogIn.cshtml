@@ -1,0 +1,78 @@
+﻿@model LaptopSales13.Models.LoginViewModel
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+@{
+    ViewBag.Title = "LogIn";
+    Layout = "~/Views/Layout/_Index.cshtml";
+}
+
+<!-- ========================= SECTION CONTENT ========================= -->
+<section class="vh-100 d-flex align-items-center bg-light">
+    <div class="container">
+        <div class="card mx-auto border-0 shadow-sm" style="max-width: 400px; border-radius: 12px;">
+            <div class="card-body p-4 p-lg-5">
+                <div class="text-center mb-4">
+                    <h4 class="fw-bold text-primary text-uppercase">Đăng nhập</h4>
+                    <p class="text-muted small">Chào mừng bạn quay trở lại!</p>
+                </div>
+
+                @using (Html.BeginForm("LogIn", "Account", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+                    @Html.ValidationSummary(true, "", new { @class = "text-danger small mb-3" })
+
+                    <div class="form-group mb-3">
+                        <label class="small fw-bold mb-1 text-muted">Tên đăng nhập</label>
+                        @Html.EditorFor(model => model.Username, new { htmlAttributes = new { @class = "form-control rounded-pill px-3", @placeholder = "Nhập username ..." } })
+                        @Html.ValidationMessageFor(model => model.Username, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="form-group mb-2">
+                        <label class="small fw-bold mb-1 text-muted">Mật khẩu</label>
+                        @Html.EditorFor(model => model.Password, new { htmlAttributes = new { @class = "form-control rounded-pill px-3", @type = "password", @placeholder = "Nhập password ..." } })
+                        @Html.ValidationMessageFor(model => model.Password, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="form-group mb-4 text-end">
+                        <a href="@Url.Action("ForgotPassword", "Account")" class="text-decoration-none small text-muted">
+                            Quên mật khẩu?
+                        </a>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <button type="submit" class="btn btn-primary btn-block w-100 rounded-pill py-2 shadow-sm fw-bold">
+                            Đăng nhập
+                        </button>
+                    </div>
+                }
+
+                @if (ViewBag.Fail != null)
+                {
+                    <script>
+        Swal.fire({
+            icon: 'error',
+            title: 'Đăng nhập thất bại',
+            text: '@Html.Raw(ViewBag.Fail)',
+            confirmButtonColor: '#007bff',
+            confirmButtonText: 'Thử lại ngay',
+            showClass: {
+                popup: 'animate__animated animate__fadeInDown'
+            },
+            hideClass: {
+                popup: 'animate__animated animate__fadeOutUp'
+            }
+        });
+                    </script>
+                }
+
+                <p class="text-center mb-0 mt-4 small text-muted">
+                    Bạn chưa có tài khoản?
+                    <a href="@Url.Action("Register", "Account")" class="text-primary fw-bold text-decoration-none">Đăng ký ngay</a>
+                </p>
+
+            </div>
+        </div>
+    </div>
+</section>
+<!-- ========================= SECTION CONTENT END// ========================= -->

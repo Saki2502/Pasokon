@@ -1,0 +1,75 @@
+﻿@model LaptopSales13.Models.RegisterViewModel
+
+@{
+    ViewBag.Title = "Register";
+    Layout = "~/Views/Layout/_Index.cshtml";
+}
+
+<!-- ========================= SECTION CONTENT ========================= -->
+<section class="vh-100 d-flex align-items-center bg-light py-5">
+    <div class="container">
+        <div class="card mx-auto border-0 shadow-sm" style="max-width: 500px; border-radius: 12px;">
+            <article class="card-body p-4 p-lg-5">
+                <header class="mb-4 text-center">
+                    <h4 class="fw-bold text-primary text-uppercase">Đăng ký tài khoản</h4>
+                    <p class="text-muted small">Tạo tài khoản để trải nghiệm mua sắm tuyệt vời</p>
+                </header>
+
+                @using (Html.BeginForm("Register", "Account", FormMethod.Post))
+                {
+                    @Html.AntiForgeryToken()
+                    @Html.ValidationSummary(true, "", new { @class = "text-danger small mb-3" })
+
+                    <div class="form-group mb-3">
+                        <label class="small fw-bold mb-1 text-muted">Tên đăng nhập</label>
+                        @Html.EditorFor(model => model.Username, new { htmlAttributes = new { @class = "form-control rounded-pill px-3", @placeholder = "Nhập username..." } })
+                        @Html.ValidationMessageFor(model => model.Username, "", new { @class = "text-danger small" })
+
+                        @if (ViewBag.error != null)
+                        {
+                            <div class="mt-1">
+                                <span class="badge bg-danger rounded-pill">@ViewBag.error</span>
+                            </div>
+                        }
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label class="small fw-bold mb-1 text-muted">Email</label>
+                        @Html.EditorFor(model => model.Email, new { htmlAttributes = new { @class = "form-control rounded-pill px-3", @placeholder = "example@gmail.com" } })
+                        @Html.ValidationMessageFor(model => model.Email, "", new { @class = "text-danger small" })
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6">
+                            <div class="form-group mb-3">
+                                <label class="small fw-bold mb-1 text-muted">Mật khẩu</label>
+                                @Html.EditorFor(model => model.Password, new { htmlAttributes = new { @class = "form-control rounded-pill px-3", @type = "password", @placeholder = "******" } })
+                                @Html.ValidationMessageFor(model => model.Password, "", new { @class = "text-danger small" })
+                            </div>
+                        </div>
+                        <div class="col-md-6">
+                            <div class="form-group mb-3">
+                                <label class="small fw-bold mb-1 text-muted">Xác nhận</label>
+                                @Html.EditorFor(model => model.ConfirmPassword, new { htmlAttributes = new { @class = "form-control rounded-pill px-3", @type = "password", @placeholder = "******" } })
+                                @Html.ValidationMessageFor(model => model.ConfirmPassword, "", new { @class = "text-danger small" })
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group mt-4">
+                        <button type="submit" class="btn btn-primary w-100 rounded-pill py-2 shadow-sm fw-bold">
+                            Tạo tài khoản
+                        </button>
+                    </div>
+                }
+
+                <p class="text-center mb-0 mt-4 small text-muted">
+                    Đã có tài khoản?
+                    <a href="@Url.Action("LogIn", "Account")" class="text-primary fw-bold text-decoration-none">Đăng nhập</a>
+                </p>
+            </article>
+        </div>
+    </div>
+</section>
+<!-- ========================= SECTION CONTENT END// ========================= -->
+

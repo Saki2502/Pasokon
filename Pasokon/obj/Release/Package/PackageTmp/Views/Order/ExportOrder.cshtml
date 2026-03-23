@@ -1,0 +1,116 @@
+﻿@model IEnumerable<LaptopSales13.Models.OrderDetail>
+@{
+    Layout = null;
+    var firstItem = Model.First();
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+        }
+
+        .invoice-title {
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body class="p-5">
+    <div class="text-center invoice-title">
+        <h2>HÓA ĐƠN BÁN HÀNG</h2>
+        @*<p>Mã đơn hàng: #@firstItem.OrderID</p>*@
+    </div>
+
+    <div class="row mb-4 pb-3" style="border-bottom: 1px solid #eee;">
+        <style>
+            .invoice-header-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-bottom: 30px;
+                border-bottom: 2px solid #333;
+                padding-bottom: 15px;
+            }
+
+                .invoice-header-table td {
+                    vertical-align: top;
+                    font-family: Arial, sans-serif;
+                    line-height: 1.6;
+                }
+
+            .text-right {
+                text-align: right;
+            }
+
+            .label-title {
+                text-transform: uppercase;
+                font-weight: bold;
+                color: #555;
+                font-size: 12px;
+                margin-bottom: 5px;
+                display: block;
+            }
+
+            .order-id {
+                color: #007bff;
+                font-size: 18px;
+                font-weight: bold;
+            }
+        </style>
+
+        <table class="invoice-header-table">
+            <tr>
+                <td style="width: 50%;">
+                    <span class="label-title">Thông tin khách hàng</span>
+                    <strong>Họ tên:</strong> @firstItem.Order.Customer.Account.LastName @firstItem.Order.Customer.Account.FirstName<br />
+                    <strong>Số điện thoại:</strong> @firstItem.Order.Customer.Account.PhoneNumber<br />
+                    <strong>Email:</strong> @firstItem.Order.Customer.Account.Email
+                </td>
+
+                <td style="width: 50%;" class="text-right">
+                    <span class="label-title">Chi tiết hóa đơn</span>
+                    Mã đơn hàng: <span class="order-id">#@firstItem.OrderID</span><br />
+                    Ngày đặt: @String.Format("{0:dd/MM/yyyy HH:mm}", firstItem.Order.OrderDate)<br />
+                    Trạng thái: <strong>@firstItem.Order.Status</strong>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <table class="table table-bordered">
+        <thead class="bg-light">
+            <tr>
+                <th>Sản phẩm</th>
+                <th class="text-center">Số lượng</th>
+                <th class="text-right">Đơn giá</th>
+                <th class="text-right">Thành tiền</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>@item.Product.ProductName</td>
+                    <td class="text-center">@item.Quantity</td>
+                    <td class="text-right">@String.Format("{0:N0}", item.UnitPrice)đ</td>
+                    <td class="text-right">@String.Format("{0:N0}", item.Quantity * item.UnitPrice)đ</td>
+                </tr>
+            }
+        </tbody>
+        <tfoot>
+            <tr>
+                <th colspan="3" class="text-right">Tổng cộng:</th>
+                <th class="text-right text-danger">@String.Format("{0:N0}", Model.Sum(x => x.Quantity * x.UnitPrice))₫</th>
+            </tr>
+        </tfoot>
+    </table>
+
+    <div class="mt-5 text-right">
+        <p><em>Cảm ơn quý khách đã mua hàng tại Pasokon!</em></p>
+    </div>
+</body>
+</html>
